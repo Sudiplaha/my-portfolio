@@ -347,13 +347,25 @@ header .navbar ul li a:hover {
 /* about section starts */
 .about {
   background: rgb(255, 255, 255);
+  
+  padding-top: 10rem;
+  scroll-margin-top: 90px; /* Adjust based on header height */
+  #about {
+  display: block;
+  height: 90px;
+  margin-top: -90px;
+  visibility: hidden;
+}
+
+
+
 }
 .about .row {
   display: flex;
   flex-direction: row;
   gap: 2rem;
   flex-wrap: wrap;
-  padding: 4rem;
+  padding: 5rem;
 }
 .about .row .image {
   text-align: center;
@@ -374,7 +386,7 @@ header .navbar ul li a:hover {
 }
 .about .row .content {
   flex: 1 1 45rem;
-  padding: 3rem;
+  padding: 5rem;
 }
 .about .row .content h3 {
   color: rgb(27, 27, 27);
@@ -460,8 +472,11 @@ header .navbar ul li a:hover {
 
 /* skills section starts */
 .skills {
-  min-height: 90vh;
+  min-height: 100vh;
   background: linear-gradient(to bottom, #57059e, #4a00e0);
+   padding-top: 10rem;
+  scroll-margin-top: 10px; /* Adjust based on header height */
+  
 }
 .skills h2 {
   color: #fff;
@@ -535,7 +550,9 @@ header .navbar ul li a:hover {
 /* education section starts */
 .education {
   background: #e5ecfb;
-  min-height: 80vh;
+  min-height: 100vh;
+  padding-top: 10rem;
+  scroll-margin-top: 90px;
 }
 .education .qoute {
   font-size: 1.5rem;
@@ -643,6 +660,8 @@ header .navbar ul li a:hover {
 .work {
   /* background: #010124; */
   background: linear-gradient(to bottom, #000031, #00002c);
+  padding-top: 10rem;
+  scroll-margin-top: 90px;
 }
 .work h2 {
   color: #fff;
@@ -764,6 +783,8 @@ header .navbar ul li a:hover {
   position: relative;
   max-width: 1200px;
   margin: 0 auto;
+   padding-top: 2rem;
+  scroll-margin-top: 90px;
 }
 .experience .timeline::after {
   content: "";
@@ -892,7 +913,9 @@ header .navbar ul li a:hover {
 /* Media queries - Responsive timeline on screens less than 600px wide */
 @media screen and (max-width: 600px) {
   .experience {
-    min-height: 80vh;
+    min-height: 80vh;  
+    padding-top: 2rem;
+  scroll-margin-top: 90px;
   }
   .experience .timeline {
     margin-top: 2rem;
@@ -934,6 +957,8 @@ header .navbar ul li a:hover {
 .contact {
   background: #e5ecfb;
   min-height: 60vh;
+    padding-top: 10rem;
+  scroll-margin-top: 90px;
 }
 .contact .container {
   max-width: 1050px;

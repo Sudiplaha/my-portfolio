@@ -14,7 +14,9 @@ html{
   font-size: 62.5%;
   overflow-x: hidden;
   scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Adjust to match navbar height */
 }
+
 body{
   background: #f7f7f7;
   font-family: 'Poppins', sans-serif;

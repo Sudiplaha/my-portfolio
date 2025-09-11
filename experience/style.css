@@ -303,6 +303,8 @@ header .navbar ul li a:hover{
   width: 100%;
   padding-left: 70px;
   padding-right: 25px;
+    padding-top: 2rem;
+  scroll-margin-top: 90px;
   }
   .experience .container::before {
   left: 60px;
